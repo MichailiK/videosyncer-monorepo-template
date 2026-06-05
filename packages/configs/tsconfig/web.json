@@ -1,0 +1,10 @@
+{
+  "extends": "./base.json",
+  "compilerOptions": {
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+
+    "lib": ["ES2024", "DOM", "DOM.Iterable"]
+  },
+  "$schema": "https://json.schemastore.org/tsconfig"
+}

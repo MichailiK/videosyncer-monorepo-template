@@ -1,0 +1,8 @@
+{
+  "references": [
+    { "path": "./tsconfig.core.json" },
+    { "path": "./tsconfig.node.json" }
+  ],
+
+  "$schema": "https://json.schemastore.org/tsconfig"
+}

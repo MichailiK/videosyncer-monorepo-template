@@ -1,0 +1,14 @@
+{
+  "extends": "@vs/configs/tsconfig/web",
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "ESNext",
+
+    "jsx": "preserve",
+    "jsxImportSource": "solid-js",
+    "types": ["vite/client"]
+  },
+  "include": ["src/**/*.ts", "src/**/*.tsx"],
+
+  "$schema": "https://json.schemastore.org/tsconfig"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "vite-template-solid",
+  "version": "0.0.0",
+  "description": "",
+  "type": "module",
+  "scripts": {
+    "start": "vite",
+    "dev": "vite",
+    "build": "vite build",
+    "serve": "vite preview"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@vs/configs": "workspace:*",
+    "eslint-plugin-solid": "^0.14.5",
+    "typescript": "^5.8.3",
+    "vite": "^6.2.6",
+    "vite-plugin-solid": "^2.11.6"
+  },
+  "dependencies": {
+    "@types/node": "^22.14.0",
+    "solid-js": "^1.9.5"
+  }
+}

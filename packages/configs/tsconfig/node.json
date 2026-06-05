@@ -1,0 +1,15 @@
+{
+  "_NOTE": "if you get an error about saying 'Cannot find type definition file for 'node'.' install @types/node to your package",
+  "extends": "./base.json",
+  "compilerOptions": {
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+
+    "types": ["node"],
+
+    "allowImportingTsExtensions": true,
+    "resolveJsonModule": true,
+    "rewriteRelativeImportExtensions": true
+  },
+  "$schema": "https://json.schemastore.org/tsconfig"
+}

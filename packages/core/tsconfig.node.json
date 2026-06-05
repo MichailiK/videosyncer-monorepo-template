@@ -1,0 +1,23 @@
+{
+  "extends": "@vs/configs/tsconfig/node",
+  "include": ["./src/**/*.node.ts"],
+
+  "compilerOptions": {
+    "plugins": [
+      {
+        "transform": "typia/lib/transform"
+      }
+    ],
+    "strictNullChecks": true,
+
+    "noEmit": false,
+    "outDir": "./dist",
+
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+    "composite": true,
+  },
+
+  "$schema": "https://json.schemastore.org/tsconfig"
+}
